@@ -21,7 +21,7 @@
   <main class="wrap">
     <h1>Splash — Privacy Policy</h1>
     <p><strong>Effective date:</strong> 2026-05-10<br />
-       <strong>Last updated:</strong> 2026-09-23</p>
+       <strong>Last updated:</strong> 2026-09-28</p>
 
     <p>
       Splash ("the app") is a personal plant care reminder app. This policy describes what
@@ -61,6 +61,8 @@
       <li><strong>AI results</strong> — the care text, health diagnoses, and winter-care guides
         returned by the AI are stored locally on the relevant plant so the app does not have to re-query. Identification
         results for plant names you have looked up are also cached locally for the same reason.</li>
+      <li><strong>Vacation dates</strong> — if you turn on vacation mode, the day you leave and
+        the day you're back, used only to hold reminders while you're away.</li>
       <li><strong>Your Gemini API key</strong> — if you choose to use AI features, the API key
         you paste into Settings is stored using the operating system's secure storage
         (<code>expo-secure-store</code>, which uses the Android Keystore / iOS Keychain). It is
@@ -155,6 +157,13 @@
         it, adds those plants to your existing library, and schedules their reminders. Imported
         plants are added alongside what you already have; nothing is overwritten.</li>
     </ul>
+    <p>
+      <strong>Plant-sitter sheet.</strong> Vacation mode can build a plain-text care list (each
+      plant's name and species, which care tasks fall due on which days while you're away, and a
+      short excerpt of your notes) and hand it to your share sheet. Like an export file, it goes
+      only where you send it — Splash doesn't transmit it anywhere — and once shared it is outside
+      Splash's control.
+    </p>
     <p>
       <strong>Please treat export files as sensitive if your notes are sensitive.</strong> They
       are unencrypted and contain your photos. Anyone who obtains the file can read it.
